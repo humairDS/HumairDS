@@ -12,7 +12,7 @@
 | Project | Description | Tech Stack | Highlights / Links |
 | :--- | :--- | :--- | :--- |
 | **PeakPilot AI Fitness** | AI Integrated Fitness System Using Gemini Api for Fitness Advice. | Python, React, Streamlt, Flask,  | [Repository](https://github.com/humairDS/PeakPilot) |
-| **A-B_Test_-_Marketing_Funnel_Analysis** | It is a system to check whether company should roll out the new ad, or not? | Python, pandas, SciPy, statsmodels, matplotlib, Jupyter | [Repository](https://github.com/humairDS/A-B_Test_-_Marketing_Funnel_Analysis) |
+| **AB Test & Marketing Funnel Analysis** | It is a system to check whether company should roll out the new ad, or not? | Python, pandas, SciPy, statsmodels, matplotlib, Jupyter | [Repository](https://github.com/humairDS/A-B_Test_-_Marketing_Funnel_Analysis) |
 | **Karachi Real Estate Strategy & Yield Engine** | Localized real estate analytics platform evaluating rental yield and investment ROI across market zones. | Python, SQL, Power BI | [Repository](https://github.com/humairDS/Karachi-Real-Estate-Strategy-Yield-Engine) |
 | **NLP Text Processing & Word Embeddings** | Pipeline for text preprocessing, TF-IDF vectorization, and semantic modeling. | NLTK, Gensim, Python | [Repository](https://github.com/humairDS/NLP-Text-Processing-Word-Embeddings) |
 | **Olist Ecommerce Analysis** | Analysis of Olist Ecommerce(Brasil) Business | SQL, Excel, PowerBi | [Repository](https://github.com/humairDS/olist-ecommerce-analysis) |
