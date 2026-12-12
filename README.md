@@ -2,7 +2,7 @@
 
 # Humair Basheer
 
-### Data Analyst → Data Scientist · BBA
+### Data Analyst | Data Scientist | BBA | Finance
 
 *I use data to answer business questions: who is leaving, what is working, and where the money should go.*
 
@@ -17,11 +17,9 @@
 
 ## 🧭 How I work
 
-```text
- Business question  →  SQL / Python  →  Statistics & ML  →  Dashboard  →  Decision
-   "Why are we         clean, join,      test, model,        Power BI,      a clear
-    losing users?"     shape the data    and validate        Streamlit      recommendation
-```
+<div align="center">
+  <img src="assets/how-i-work.svg" alt="How I work: Ask, Prepare, Analyze, Visualize, Decide" width="100%" />
+</div>
 
 My BBA gives me the business side, and the code gives me the evidence. Every project here starts with a decision someone has to make and ends with a recommendation they can act on.
 
@@ -91,16 +89,14 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 | [**NLP Text Processing & Word Embeddings**](https://github.com/humairDS/NLP-Text-Processing-Word-Embeddings) | Text cleaning, TF-IDF and Word2Vec pipeline | NLTK, Gensim |
 | [**Algerian Forest Fire Analysis**](https://github.com/humairDS/algerian_forest_fire_analysis) | EDA and regression models that predict fire risk | pandas, scikit-learn, Jupyter |
 
-<details>
-<summary><b>🧱 Python foundations (OOP practice projects)</b></summary>
-<br>
+### 🧱 Python Foundations (OOP)
 
-- [Bank Management System](https://github.com/humairDS/Bank-Management-System): accounts, deposits and withdrawals
-- [School Management System](https://github.com/humairDS/Student_Management_System): students, classes and records
-- [Library Management System](https://github.com/humairDS/Library_Management_System): books, members and loans
-- [Restaurant Order System](https://github.com/humairDS/Restaurent_Order_System): orders and menu, built with Flask
-
-</details>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**Bank Management System**](https://github.com/humairDS/Bank-Management-System) | Simulates a bank: accounts, deposits and withdrawals | Python, OOP |
+| [**School Management System**](https://github.com/humairDS/Student_Management_System) | Manages students, classes and records | Python, OOP |
+| [**Library Management System**](https://github.com/humairDS/Library_Management_System) | Tracks books, members and loans | Python, OOP |
+| [**Restaurant Order System**](https://github.com/humairDS/Restaurent_Order_System) | Takes and manages restaurant orders through a web interface | Python, OOP, Flask |
 
 ---
 
