@@ -1,36 +1,124 @@
-# Hi there, I'm Humair <br><br> **Data Analyst & aspiring Data Scientist** finishing up my BBA, with a core focus on converting raw data into actionable business value.
+<div align="center">
 
+# Humair Basheer
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/humairds/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humairbasheer/?isSelfProfile=true) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@HumairBasheer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:humairbashiryousufi@gmail.com) 
+### Data Analyst → Data Scientist · BBA
 
-# 💻 Tech Stack:
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+*I use data to answer business questions: who is leaving, what is working, and where the money should go.*
 
-## 📌 Featured Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humairbasheer/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:humairbashiryousufi@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@HumairBasheer)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/humairds/)
 
-| Project | Description | Tech Stack | Highlights / Links |
-| :--- | :--- | :--- | :--- |
-| **PeakPilot AI Fitness** | AI Integrated Fitness System Using Gemini Api for Fitness Advice. | Python, React, Streamlt, Flask,  | [Repository](https://github.com/humairDS/PeakPilot) |
-| **AB Test & Marketing Funnel Analysis** | It is a system to check whether company should roll out the new ad, or not? | Python, pandas, SciPy, statsmodels, matplotlib, Jupyter | [Repository](https://github.com/humairDS/A-B_Test_-_Marketing_Funnel_Analysis) |
-| **Karachi Real Estate Strategy & Yield Engine** | Localized real estate analytics platform evaluating rental yield and investment ROI across market zones. | Python, SQL, Power BI | [Repository](https://github.com/humairDS/Karachi-Real-Estate-Strategy-Yield-Engine) |
-| **HR Attrition and Perfomace** | System for HR to check why employees are leaving and how to react to it | Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, seaborn, matplotlib) | [Repository](https://github.com/humairDS/HR_Attrition_and_Perfomace) |
-| **NLP Text Processing & Word Embeddings** | Pipeline for text preprocessing, TF-IDF vectorization, and semantic modeling. | NLTK, Gensim, Python | [Repository](https://github.com/humairDS/NLP-Text-Processing-Word-Embeddings) |
-| **Olist Ecommerce Analysis** | Analysis of Olist Ecommerce(Brasil) Business | SQL, Excel, PowerBi | [Repository](https://github.com/humairDS/olist-ecommerce-analysis) |
-| **ANN Classification Churn Prediction** | An end-to-end Artificial Neural Network(ANN) pipeline designed to identify banking customers at risk of cancelling their credit card subscription. | Python,Anaconda, Streamlit | [Repository](https://github.com/humairDS/ANN_Churn_Prediction_System) |
-| **Customer Churn Prediction** | An end-to-end Machine Learning pipeline designed to identify telecom customers at risk of cancelling their subscriptions. | Python, Streamlit | [Repository](https://github.com/humairDS/Customer-Churn-Prediction-) |
-| **Algerian Forest Fire Analysis** | End-to-end Data Science project — EDA & ML regression on Algerian forest fire dataset | Python, Anaconda, Jupyter Notebook | [Repository](https://github.com/humairDS/algerian_forest_fire_analysis) |
-| **Bank Management System** | Simple Python project that shows how a Banking System work. | Python, Anaconda | [Repository](https://github.com/humairDS/Bank-Management-System) |
-| **School Management System** | This is a OOP Python project that simulates a Schooling System. | Python, Anaconda | [Repository](https://github.com/humairDS/Student_Management_System) |
-| **Restaurment Management System** | This is a OOP Python project using flask to see a Restaurement Management System. | Python, Anaconda | [Repository](https://github.com/humairDS/Restaurent_Order_System) |
-| **Library Management System** | TA simple Library Management System built in Python using Object-Oriented Programming (OOP) concepts.. | Python, Anaconda | [Repository](https://github.com/humairDS/Library_Management_System) |
-
+</div>
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=HumairDS&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=HumairDS&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=HumairDS&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🧭 How I work
 
+```text
+ Business question  →  SQL / Python  →  Statistics & ML  →  Dashboard  →  Decision
+   "Why are we         clean, join,      test, model,        Power BI,      a clear
+    losing users?"     shape the data    and validate        Streamlit      recommendation
+```
 
+My BBA gives me the business side, and the code gives me the evidence. Every project here starts with a decision someone has to make and ends with a recommendation they can act on.
+
+- 🔭 **Right now:** building end-to-end ML apps that a non-technical user can open and use
+- 🌱 **Learning:** deep learning with TensorFlow, and LLM-powered apps (Gemini API)
+- 🤝 **Open to:** Data Analyst and junior Data Scientist roles, internships, and collaborations
+
+---
+
+## 🛠️ Toolkit
+
+**Analysis & BI**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Statistics & Machine Learning**<br>
+![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)
+![Gensim](https://img.shields.io/badge/Gensim-2E7D32?style=for-the-badge&logo=python&logoColor=white)
+
+**Visualization**<br>
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+**Apps & Deployment**<br>
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Workflow**<br>
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📌 Featured Work
+
+### 📈 Business Analytics
+
+| Project | The question it answers | Stack |
+| :--- | :--- | :--- |
+| [**Karachi Real Estate Strategy & Yield Engine**](https://github.com/humairDS/Karachi-Real-Estate-Strategy-Yield-Engine) | Which Karachi zones give the best rental yield and ROI? | Python, SQLite, Plotly, Streamlit, Power BI |
+| [**Olist E-commerce Analysis**](https://github.com/humairDS/olist-ecommerce-analysis) | What drives revenue, delivery delays and customer satisfaction for a Brazilian marketplace? | SQL, Excel, Power BI (DAX) |
+| [**A/B Test & Marketing Funnel Analysis**](https://github.com/humairDS/A-B_Test_-_Marketing_Funnel_Analysis) | Should the company roll out the new ad? Answered with hypothesis testing. | Python, SciPy, statsmodels, Jupyter |
+| [**HR Attrition & Performance**](https://github.com/humairDS/HR_Attrition_and_Perfomace) | Why are employees leaving, and what should HR do about it? | pandas, statsmodels, scikit-learn, seaborn |
+
+### 🤖 Machine Learning & AI
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**PeakPilot: AI Fitness**](https://github.com/humairDS/PeakPilot) | Full-stack fitness app with AI coaching from Google Gemini | React, Flask, PostgreSQL, scikit-learn, Gemini API |
+| [**ANN Churn Prediction**](https://github.com/humairDS/ANN_Churn_Prediction_System) | A neural network that flags bank customers likely to cancel their credit card | TensorFlow/Keras, TensorBoard, Streamlit |
+| [**Customer Churn Prediction**](https://github.com/humairDS/Customer-Churn-Prediction-) | Flags telecom customers at risk of cancelling, served in a web app | scikit-learn, Streamlit |
+| [**NLP Text Processing & Word Embeddings**](https://github.com/humairDS/NLP-Text-Processing-Word-Embeddings) | Text cleaning, TF-IDF and Word2Vec pipeline | NLTK, Gensim |
+| [**Algerian Forest Fire Analysis**](https://github.com/humairDS/algerian_forest_fire_analysis) | EDA and regression models that predict fire risk | pandas, scikit-learn, Jupyter |
+
+<details>
+<summary><b>🧱 Python foundations (OOP practice projects)</b></summary>
+<br>
+
+- [Bank Management System](https://github.com/humairDS/Bank-Management-System): accounts, deposits and withdrawals
+- [School Management System](https://github.com/humairDS/Student_Management_System): students, classes and records
+- [Library Management System](https://github.com/humairDS/Library_Management_System): books, members and loans
+- [Restaurant Order System](https://github.com/humairDS/Restaurent_Order_System): orders and menu, built with Flask
+
+</details>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=HumairDS&theme=dark&hide_border=true&show_icons=true" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=HumairDS&theme=dark&hide_border=true&layout=compact" />
+<br>
+<img src="https://streak-stats.demolab.com/?user=HumairDS&theme=dark&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**If a project here is useful to you, a ⭐ is always appreciated.**
+
+</div>
