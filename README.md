@@ -15,21 +15,27 @@
 
 ---
 
-## 🧭 How I work
+## About Me
 
-<div align="center">
-  <img src="assets/how-i-work.svg" alt="How I work: Ask, Prepare, Analyze, Visualize, Decide" width="100%" />
-</div>
-
-My BBA gives me the business side, and the code gives me the evidence. Every project here starts with a decision someone has to make and ends with a recommendation they can act on.
-
-- 🔭 **Right now:** building end-to-end ML apps that a non-technical user can open and use
-- 🌱 **Learning:** deep learning with TensorFlow, and LLM-powered apps (Gemini API)
-- 🤝 **Open to:** Data Analyst and junior Data Scientist roles, internships, and collaborations
+- Final-year **BBA** student who pairs business thinking with hands-on data skills
+- Turn raw data into **clear recommendations** that managers can act on
+- Build analysis end to end: **SQL and Python** for the data, **statistics and ML** for the evidence, **Power BI and Streamlit** for the story
+- Currently building ML apps that a non-technical user can open and use
+- Learning deep learning with TensorFlow and LLM-powered apps with the Gemini API
+- Open to **Data Analyst** and **junior Data Scientist** roles, internships and collaborations
 
 ---
 
-## 🛠️ Toolkit
+## How I Work
+
+| 01. Ask | 02. Prepare | 03. Analyze | 04. Visualize | 05. Decide |
+| :---: | :---: | :---: | :---: | :---: |
+| Business question | SQL · Python | Statistics · ML | Power BI · Streamlit | Recommendation |
+| Frame the decision | Clean, join, shape | Test, model, validate | Dashboards that explain | Action backed by data |
+
+---
+
+## Toolkit
 
 **Analysis & BI**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -68,9 +74,9 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 
 ---
 
-## 📌 Featured Work
+## Featured Work
 
-### 📈 Business Analytics
+### Business Analytics
 
 | Project | The question it answers | Stack |
 | :--- | :--- | :--- |
@@ -79,7 +85,7 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 | [**A/B Test & Marketing Funnel Analysis**](https://github.com/humairDS/A-B_Test_-_Marketing_Funnel_Analysis) | Should the company roll out the new ad? Answered with hypothesis testing. | Python, SciPy, statsmodels, Jupyter |
 | [**HR Attrition & Performance**](https://github.com/humairDS/HR_Attrition_and_Perfomace) | Why are employees leaving, and what should HR do about it? | pandas, statsmodels, scikit-learn, seaborn |
 
-### 🤖 Machine Learning & AI
+### Machine Learning & AI
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -89,7 +95,7 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 | [**NLP Text Processing & Word Embeddings**](https://github.com/humairDS/NLP-Text-Processing-Word-Embeddings) | Text cleaning, TF-IDF and Word2Vec pipeline | NLTK, Gensim |
 | [**Algerian Forest Fire Analysis**](https://github.com/humairDS/algerian_forest_fire_analysis) | EDA and regression models that predict fire risk | pandas, scikit-learn, Jupyter |
 
-### 🧱 Python Foundations (OOP)
+### Python Foundations (OOP)
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -100,7 +106,7 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -115,6 +121,6 @@ My BBA gives me the business side, and the code gives me the evidence. Every pro
 
 <div align="center">
 
-**If a project here is useful to you, a ⭐ is always appreciated.**
+**Thanks for visiting. Feel free to reach out on LinkedIn or by email.**
 
 </div>
